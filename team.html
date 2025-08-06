@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Page title with twig</title>
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <!-- Mobile Meta -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <meta name="viewport" content="width=device-width, target-densitydpi=device-dpi"> -->
+
+    <!-- Prevent click-to-call by Skype -->
+    <meta name="SKYPE_TOOLBAR" content="SKYPE_TOOLBAR_PARSER_COMPATIBLE" />
+
+    <!-- Prevent iOS Safary detect numbers as phone -->
+    <meta name="format-detection" content="telephone=no">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="favicon.ico">
+
+    <!-- build:styles_version -->
+    <link rel="stylesheet" href="template_styles.css">
+    <!-- endbuild -->
+
+</head>
+
+<body class="page-main">
+
+    <div class="page">
+        <header id="header" class="header" data-header-scroll-down>
+            <div class="header-top">
+                <div class="container">
+                    <div class="d-flex align-items-center">
+                        <div class="col-sm-1 col-2 header_logo">
+                            <a href="/" class="logo">
+
+                                <svg aria-hidden="true" class="icon icon-logo">
+    <use xlink:href="assets/images/required/sprite.svg#logo"></use>
+  </svg>
+
+                            </a>
+                        </div>
+                        <div class="elem-burger  hidden-lg hidden-md hidden-sm">
+                            <div class="hamburger" data-hamburger>
+                                <div class="hamburger__menu">
+                                    <span class="hamburger__line"></span>
+                                    <span class="hamburger__line"></span>
+                                    <span class="hamburger__line"></span>
+                                </div>
+                                <div class="hamburger__cross">
+                                    <span class="hamburger__cross-line"></span>
+                                    <span class="hamburger__cross-line"></span>
+                                </div>
+                            </div>
+
+                            <div class="menu-mobile__bg">
+                                <div class="menu-mobile" data-menu-mobile>
+                                    <div class="menu-mobile__top">
+                                        <div class="menu-mobile__title">Навигация</div>
+                                        <div class="menu-mobile__close" data-close>Закрыть</div>
+                                    </div>
+                                    <div class="menu-mobile__bottom">
+
+                                        <div class="header__city">Удмуртия</div>
+
+
+                                        <nav class="menu-top " data-menu-top data-scroll-to>
+
+                                            <ul class="menu-top__list">
+
+                                                <li class="menu-top__item">
+                                                    <a href="main.html" class="menu-top__link
+                             ">
+                        Главная
+                    </a>
+                                                </li>
+                                                <li class="menu-top__item">
+                                                    <a href="activity.html" class="menu-top__link
+                             ">
+                        Мероприятия
+                    </a>
+                                                </li>
+                                                <li class="menu-top__item">
+                                                    <a href="match.html" class="menu-top__link
+                             menu-top__link_active">
+                        Матчи
+                    </a>
+                                                </li>
+                                                <li class="menu-top__item">
+                                                    <a href="photos.html" class="menu-top__link
+                             ">
+                        Медиа
+                    </a>
+                                                </li>
+                                                <li class="menu-top__item">
+                                                    <a href="news.html" class="menu-top__link
+                             ">
+                        Новости
+                    </a>
+                                                </li>
+                                                <li class="menu-top__item">
+                                                    <a href="adaptive.html" class="menu-top__link
+                             ">
+                        Адаптивный спорт
+                    </a>
+                                                </li>
+
+                                            </ul>
+                                        </nav>
+
+
+
+                                        <nav class="menu-header " data-menu-header data-scroll-to>
+
+                                            <ul class="menu-header__list">
+
+                                                <li class="menu-header__item">
+                                                    <a href="docs.html" class="menu-header__link
+                             ">
+                        Документы
+                    </a>
+                                                </li>
+                                                <li class="menu-header__item">
+                                                    <a href="contacts.html" class="menu-header__link
+                             ">
+                        Контакты
+                    </a>
+                                                </li>
+                                                <li class="menu-header__item">
+                                                    <a href="about.html" class="menu-header__link
+                             ">
+                        О нас
+                    </a>
+                                                </li>
+
+                                            </ul>
+                                        </nav>
+
+
+
+                                        <div class="header__social col-sm-2 d-flex align-items-center">
+                                            <a href="#" class="header__social-link"> <svg aria-hidden="true" class="icon icon-vk">
+    <use xlink:href="assets/images/required/sprite.svg#vk"></use>
+  </svg>
+                                            </a>
+                                            <a href="#" class="header__social-link"> <svg aria-hidden="true" class="icon icon-fb">
+    <use xlink:href="assets/images/required/sprite.svg#fb"></use>
+  </svg>
+                                            </a>
+                                            <a href="#" class="header__social-link"> <svg aria-hidden="true" class="icon icon-tw">
+    <use xlink:href="assets/images/required/sprite.svg#tw"></use>
+  </svg>
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <a class="elem-btn popup-modal " data-popup-modal href="#feedback">Обратная связь</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-8 d-flex align-items-center hidden-xs">
+
+                            <div class="header__city">Удмуртия</div>
+
+
+                            <nav class="menu-header " data-menu-header data-scroll-to>
+
+                                <ul class="menu-header__list">
+
+                                    <li class="menu-header__item">
+                                        <a href="docs.html" class="menu-header__link
+                             ">
+                        Документы
+                    </a>
+                                    </li>
+                                    <li class="menu-header__item">
+                                        <a href="contacts.html" class="menu-header__link
+                             ">
+                        Контакты
+                    </a>
+                                    </li>
+                                    <li class="menu-header__item">
+                                        <a href="about.html" class="menu-header__link
+                             ">
+                        О нас
+                    </a>
+                                    </li>
+
+                                </ul>
+                            </nav>
+
+
+
+                        </div>
+                        <div class="header__feedback col-sm-3 hidden-xs">
+                            <a class="elem-btn popup-modal " data-popup-modal href="#feedback">Обратная связь</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="header-bottom hidden-xs">
+                <div class="container">
+                    <div class="d-flex align-items-center">
+                        <div class="col-sm-10 d-flex align-items-center">
+
+
+                            <nav class="menu-top " data-menu-top data-scroll-to>
+
+                                <ul class="menu-top__list">
+
+                                    <li class="menu-top__item">
+                                        <a href="main.html" class="menu-top__link
+                             ">
+                        Главная
+                    </a>
+                                    </li>
+                                    <li class="menu-top__item">
+                                        <a href="activity.html" class="menu-top__link
+                             ">
+                        Мероприятия
+                    </a>
+                                    </li>
+                                    <li class="menu-top__item">
+                                        <a href="match.html" class="menu-top__link
+                             menu-top__link_active">
+                        Матчи
+                    </a>
+                                    </li>
+                                    <li class="menu-top__item">
+                                        <a href="photos.html" class="menu-top__link
+                             ">
+                        Медиа
+                    </a>
+                                    </li>
+                                    <li class="menu-top__item">
+                                        <a href="news.html" class="menu-top__link
+                             ">
+                        Новости
+                    </a>
+                                    </li>
+                                    <li class="menu-top__item">
+                                        <a href="adaptive.html" class="menu-top__link
+                             ">
+                        Адаптивный спорт
+                    </a>
+                                    </li>
+
+                                </ul>
+                            </nav>
+
+                        </div>
+                        <div class="header__social col-sm-2 d-flex align-items-center">
+                            <a href="#" class="header__social-link"> <svg aria-hidden="true" class="icon icon-vk">
+    <use xlink:href="assets/images/required/sprite.svg#vk"></use>
+  </svg>
+                            </a>
+                            <a href="#" class="header__social-link"> <svg aria-hidden="true" class="icon icon-fb">
+    <use xlink:href="assets/images/required/sprite.svg#fb"></use>
+  </svg>
+                            </a>
+                            <a href="#" class="header__social-link"> <svg aria-hidden="true" class="icon icon-tw">
+    <use xlink:href="assets/images/required/sprite.svg#tw"></use>
+  </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main>
+
+
+
+            <div class="breadcrumbs ">
+                <div class="container">
+                    <div class="breadcrumbs__wrapper col-sm-12">
+
+                        <div class="breadcrumbs__item">
+                            <a href="#" class="breadcrumbs__link">Матчи</a>
+                        </div>
+
+                        <div class="breadcrumbs__item">
+                            <a href="#" class="breadcrumbs__link">Красные крылья VS Буревестник</a>
+                        </div>
+
+                        <div class="breadcrumbs__item">
+                            <span class="breadcrumbs__text">Красные крылья</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="box-details__wrapper">
+                <div class="container">
+                    <div class="box-info box-details__alt">
+                        <div class="box-details__top">
+                            <div class="box-versus__item">
+                                <div class="box-versus__logo">
+                                    <img src="assets/images/example/team-logo1.png" alt="">
+                                </div>
+                                <div class="box-versus__info">
+                                    <div class="box-versus__team">Команда</div>
+                                    <div class="box-versus__name">Красные крылья</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="box-details__bottom">
+                            <h3>Состав команды</h3>
+                            <form action="" class="box-banner__search">
+                                <div class="box-banner__top">
+
+                                    <div class="box-banner__search-box">
+                                        <div class="box-banner__search-icon">
+
+                                            <svg aria-hidden="true" class="icon icon-search">
+    <use xlink:href="assets/images/required/sprite.svg#search"></use>
+  </svg>
+
+                                        </div>
+                                        <input type="text" placeholder="Поиск по участникам команды">
+                                    </div>
+                                    <button type="submit" class="elem-btn">Найти</button>
+                                </div>
+
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="container">
+                    <div class="box-team">
+
+                        <div class="box-news__row box-activity__row hidden-xs">
+                            <div class="elem-activity box-news__item">
+                                <div class="elem-activity__img">
+                                    <img src="assets/images/example/team-pic.jpg" alt="news">
+                                </div>
+
+                                <div class="elem-activity__bottom">
+                                    <div class="elem-activity__title">21 год</div>
+                                    <div class="elem-activity__desc">Иванов Иван <br> Иванович</div>
+                                    <a href="player.html" class="elem-activity__link">Карточка игрока</a>
+                                </div>
+                            </div>
+                            <div class="elem-activity box-news__item">
+                                <div class="elem-activity__img">
+                                    <img src="assets/images/example/team-pic.jpg" alt="news">
+                                </div>
+
+                                <div class="elem-activity__bottom">
+                                    <div class="elem-activity__title">21 год</div>
+                                    <div class="elem-activity__desc">Иванов Иван <br> Иванович</div>
+                                    <a href="player.html" class="elem-activity__link">Карточка игрока</a>
+                                </div>
+                            </div>
+                            <div class="elem-activity box-news__item">
+                                <div class="elem-activity__img">
+                                    <img src="assets/images/example/team-pic.jpg" alt="news">
+                                </div>
+
+                                <div class="elem-activity__bottom">
+                                    <div class="elem-activity__title">21 год</div>
+                                    <div class="elem-activity__desc">Иванов Иван <br> Иванович</div>
+                                    <a href="player.html" class="elem-activity__link">Карточка игрока</a>
+                                </div>
+                            </div>
+                            <div class="elem-activity box-news__item">
+                                <div class="elem-activity__img">
+                                    <img src="assets/images/example/team-pic.jpg" alt="news">
+                                </div>
+
+                                <div class="elem-activity__bottom">
+                                    <div class="elem-activity__title">21 год</div>
+                                    <div class="elem-activity__desc">Иванов Иван <br> Иванович</div>
+                                    <a href="player.html" class="elem-activity__link">Карточка игрока</a>
+                                </div>
+                            </div>
+                            <div class="elem-activity box-news__item">
+                                <div class="elem-activity__img">
+                                    <img src="assets/images/example/team-pic.jpg" alt="news">
+                                </div>
+
+                                <div class="elem-activity__bottom">
+                                    <div class="elem-activity__title">21 год</div>
+                                    <div class="elem-activity__desc">Иванов Иван <br> Иванович</div>
+                                    <a href="player.html" class="elem-activity__link">Карточка игрока</a>
+                                </div>
+                            </div>
+                            <div class="elem-activity box-news__item">
+                                <div class="elem-activity__img">
+                                    <img src="assets/images/example/team-pic.jpg" alt="news">
+                                </div>
+
+                                <div class="elem-activity__bottom">
+                                    <div class="elem-activity__title">21 год</div>
+                                    <div class="elem-activity__desc">Иванов Иван <br> Иванович</div>
+                                    <a href="player.html" class="elem-activity__link">Карточка игрока</a>
+                                </div>
+                            </div>
+                            <div class="elem-activity box-news__item">
+                                <div class="elem-activity__img">
+                                    <img src="assets/images/example/team-pic.jpg" alt="news">
+                                </div>
+
+                                <div class="elem-activity__bottom">
+                                    <div class="elem-activity__title">21 год</div>
+                                    <div class="elem-activity__desc">Иванов Иван <br> Иванович</div>
+                                    <a href="player.html" class="elem-activity__link">Карточка игрока</a>
+                                </div>
+                            </div>
+                            <div class="elem-activity box-news__item">
+                                <div class="elem-activity__img">
+                                    <img src="assets/images/example/team-pic.jpg" alt="news">
+                                </div>
+
+                                <div class="elem-activity__bottom">
+                                    <div class="elem-activity__title">21 год</div>
+                                    <div class="elem-activity__desc">Иванов Иван <br> Иванович</div>
+                                    <a href="player.html" class="elem-activity__link">Карточка игрока</a>
+                                </div>
+                            </div>
+                            <div class="elem-activity box-news__item">
+                                <div class="elem-activity__img">
+                                    <img src="assets/images/example/team-pic.jpg" alt="news">
+                                </div>
+
+                                <div class="elem-activity__bottom">
+                                    <div class="elem-activity__title">21 год</div>
+                                    <div class="elem-activity__desc">Иванов Иван <br> Иванович</div>
+                                    <a href="player.html" class="elem-activity__link">Карточка игрока</a>
+                                </div>
+                            </div>
+                            <div class="elem-activity box-news__item">
+                                <div class="elem-activity__img">
+                                    <img src="assets/images/example/team-pic.jpg" alt="news">
+                                </div>
+
+                                <div class="elem-activity__bottom">
+                                    <div class="elem-activity__title">21 год</div>
+                                    <div class="elem-activity__desc">Иванов Иван <br> Иванович</div>
+                                    <a href="player.html" class="elem-activity__link">Карточка игрока</a>
+                                </div>
+                            </div>
+                            <div class="elem-activity box-news__item">
+                                <div class="elem-activity__img">
+                                    <img src="assets/images/example/team-pic.jpg" alt="news">
+                                </div>
+
+                                <div class="elem-activity__bottom">
+                                    <div class="elem-activity__title">21 год</div>
+                                    <div class="elem-activity__desc">Иванов Иван <br> Иванович</div>
+                                    <a href="player.html" class="elem-activity__link">Карточка игрока</a>
+                                </div>
+                            </div>
+                            <div class="elem-activity box-news__item">
+                                <div class="elem-activity__img">
+                                    <img src="assets/images/example/team-pic.jpg" alt="news">
+                                </div>
+
+                                <div class="elem-activity__bottom">
+                                    <div class="elem-activity__title">21 год</div>
+                                    <div class="elem-activity__desc">Иванов Иван <br> Иванович</div>
+                                    <a href="player.html" class="elem-activity__link">Карточка игрока</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="box-news__row box-activity__row hidden-lg hidden-md hidden-sm" data-slider>
+                            <div class="swiper-wrapper">
+                                <div class="elem-activity box-news__item swiper-slide">
+                                    <div class="elem-activity__img">
+                                        <img src="assets/images/example/team-pic.jpg" alt="news">
+                                    </div>
+
+                                    <div class="elem-activity__bottom">
+                                        <div class="elem-activity__title">21 год</div>
+                                        <div class="elem-activity__desc">Иванов Иван <br> Иванович</div>
+                                        <a href="player.html" class="elem-activity__link">Карточка игрока</a>
+                                    </div>
+                                </div>
+                                <div class="elem-activity box-news__item swiper-slide">
+                                    <div class="elem-activity__img">
+                                        <img src="assets/images/example/team-pic.jpg" alt="news">
+                                    </div>
+
+                                    <div class="elem-activity__bottom">
+                                        <div class="elem-activity__title">21 год</div>
+                                        <div class="elem-activity__desc">Иванов Иван <br> Иванович</div>
+                                        <a href="player.html" class="elem-activity__link">Карточка игрока</a>
+                                    </div>
+                                </div>
+                                <div class="elem-activity box-news__item swiper-slide">
+                                    <div class="elem-activity__img">
+                                        <img src="assets/images/example/team-pic.jpg" alt="news">
+                                    </div>
+
+                                    <div class="elem-activity__bottom">
+                                        <div class="elem-activity__title">21 год</div>
+                                        <div class="elem-activity__desc">Иванов Иван <br> Иванович</div>
+                                        <a href="player.html" class="elem-activity__link">Карточка игрока</a>
+                                    </div>
+                                </div>
+                                <div class="elem-activity box-news__item swiper-slide">
+                                    <div class="elem-activity__img">
+                                        <img src="assets/images/example/team-pic.jpg" alt="news">
+                                    </div>
+
+                                    <div class="elem-activity__bottom">
+                                        <div class="elem-activity__title">21 год</div>
+                                        <div class="elem-activity__desc">Иванов Иван <br> Иванович</div>
+                                        <a href="player.html" class="elem-activity__link">Карточка игрока</a>
+                                    </div>
+                                </div>
+                                <div class="elem-activity box-news__item swiper-slide">
+                                    <div class="elem-activity__img">
+                                        <img src="assets/images/example/team-pic.jpg" alt="news">
+                                    </div>
+
+                                    <div class="elem-activity__bottom">
+                                        <div class="elem-activity__title">21 год</div>
+                                        <div class="elem-activity__desc">Иванов Иван <br> Иванович</div>
+                                        <a href="player.html" class="elem-activity__link">Карточка игрока</a>
+                                    </div>
+                                </div>
+                                <div class="elem-activity box-news__item swiper-slide">
+                                    <div class="elem-activity__img">
+                                        <img src="assets/images/example/team-pic.jpg" alt="news">
+                                    </div>
+
+                                    <div class="elem-activity__bottom">
+                                        <div class="elem-activity__title">21 год</div>
+                                        <div class="elem-activity__desc">Иванов Иван <br> Иванович</div>
+                                        <a href="player.html" class="elem-activity__link">Карточка игрока</a>
+                                    </div>
+                                </div>
+                                <div class="elem-activity box-news__item swiper-slide">
+                                    <div class="elem-activity__img">
+                                        <img src="assets/images/example/team-pic.jpg" alt="news">
+                                    </div>
+
+                                    <div class="elem-activity__bottom">
+                                        <div class="elem-activity__title">21 год</div>
+                                        <div class="elem-activity__desc">Иванов Иван <br> Иванович</div>
+                                        <a href="player.html" class="elem-activity__link">Карточка игрока</a>
+                                    </div>
+                                </div>
+                                <div class="elem-activity box-news__item swiper-slide">
+                                    <div class="elem-activity__img">
+                                        <img src="assets/images/example/team-pic.jpg" alt="news">
+                                    </div>
+
+                                    <div class="elem-activity__bottom">
+                                        <div class="elem-activity__title">21 год</div>
+                                        <div class="elem-activity__desc">Иванов Иван <br> Иванович</div>
+                                        <a href="player.html" class="elem-activity__link">Карточка игрока</a>
+                                    </div>
+                                </div>
+                                <div class="elem-activity box-news__item swiper-slide">
+                                    <div class="elem-activity__img">
+                                        <img src="assets/images/example/team-pic.jpg" alt="news">
+                                    </div>
+
+                                    <div class="elem-activity__bottom">
+                                        <div class="elem-activity__title">21 год</div>
+                                        <div class="elem-activity__desc">Иванов Иван <br> Иванович</div>
+                                        <a href="player.html" class="elem-activity__link">Карточка игрока</a>
+                                    </div>
+                                </div>
+                                <div class="elem-activity box-news__item swiper-slide">
+                                    <div class="elem-activity__img">
+                                        <img src="assets/images/example/team-pic.jpg" alt="news">
+                                    </div>
+
+                                    <div class="elem-activity__bottom">
+                                        <div class="elem-activity__title">21 год</div>
+                                        <div class="elem-activity__desc">Иванов Иван <br> Иванович</div>
+                                        <a href="player.html" class="elem-activity__link">Карточка игрока</a>
+                                    </div>
+                                </div>
+                                <div class="elem-activity box-news__item swiper-slide">
+                                    <div class="elem-activity__img">
+                                        <img src="assets/images/example/team-pic.jpg" alt="news">
+                                    </div>
+
+                                    <div class="elem-activity__bottom">
+                                        <div class="elem-activity__title">21 год</div>
+                                        <div class="elem-activity__desc">Иванов Иван <br> Иванович</div>
+                                        <a href="player.html" class="elem-activity__link">Карточка игрока</a>
+                                    </div>
+                                </div>
+                                <div class="elem-activity box-news__item swiper-slide">
+                                    <div class="elem-activity__img">
+                                        <img src="assets/images/example/team-pic.jpg" alt="news">
+                                    </div>
+
+                                    <div class="elem-activity__bottom">
+                                        <div class="elem-activity__title">21 год</div>
+                                        <div class="elem-activity__desc">Иванов Иван <br> Иванович</div>
+                                        <a href="player.html" class="elem-activity__link">Карточка игрока</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="box-news__bottom elem-pagination d-flex align-items-center">
+                            <div class="elem-pagination__wrapper d-flex align-items-center">
+                                <a href="#0" class="elem-pagination__prew"></a>
+                                <div class="elem-pagination__row d-flex align-items-center">
+                                    <a href="#0" class="elem-pagination__link active">1</a>
+                                    <a href="#0" class="elem-pagination__link">2</a>
+                                    <a href="#0" class="elem-pagination__link">3</a>
+                                    <a href="#0" class="elem-pagination__link">4</a>
+                                </div>
+                                <div class="elem-pagination__end d-flex align-items-center">
+                                    <a href="#0" class="elem-pagination__next"></a>
+                                    <a href="#0" class="elem-pagination__link">57</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="container">
+                        <div class="box-contact d-flex align-items-center">
+                            <div class="box-contact__info col-lg-4 col-sm-12">
+                                <div class="box-contact__item">
+                                    <div class="box-contact__title">Номер телефона</div>
+                                    <div class="box-contact__text">
+                                        <div class="box-contact__img"> <svg aria-hidden="true" class="icon icon-phone">
+    <use xlink:href="assets/images/required/sprite.svg#phone"></use>
+  </svg>
+                                        </div>
+                                        <span>+7 (912) 850-33-44</span>
+                                    </div>
+                                </div>
+                                <div class="box-contact__item">
+                                    <div class="box-contact__title">Электронная почта</div>
+                                    <div class="box-contact__text">
+                                        <div class="box-contact__img"> <svg aria-hidden="true" class="icon icon-mail">
+    <use xlink:href="assets/images/required/sprite.svg#mail"></use>
+  </svg>
+                                        </div>
+                                        <span>info@udmbasket.ru</span>
+                                    </div>
+                                </div>
+                                <div class="box-contact__item">
+                                    <div class="box-contact__title">Наш адрес</div>
+                                    <div class="box-contact__text">
+                                        <div class="box-contact__img"> <svg aria-hidden="true" class="icon icon-marker2">
+    <use xlink:href="assets/images/required/sprite.svg#marker2"></use>
+  </svg>
+                                        </div>
+                                        <span>Г. Ижевск, ул. 50 лет Пионерии, д. 41, оф. 7</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="box-contact__map col-lg-8 col-sm-12">
+                                <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3A0a4bbb8eb5cd212e66b45c51b76914d0cc957d6a3bfed9b9aa977844235143b1&amp;source=constructor" width="100%" height="316" frameborder="0"></iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+        </main>
+
+        <footer class="footer" id="footer">
+            <div class="container">
+                <div class="d-flex footer__wrapper">
+                    <div class="col-sm-3">
+                        <h2>Навигация</h2>
+                        <nav class="footer-menu">
+                            <ul class="footer-menu__list">
+                                <div class="footer-menu__item"><a href="#" class="footer-menu__link">Главная</a></div>
+                                <div class="footer-menu__item"><a href="#" class="footer-menu__link">Мероприятия</a></div>
+                                <div class="footer-menu__item"><a href="#" class="footer-menu__link">Адаптивный спорт</a></div>
+                            </ul>
+                        </nav>
+                    </div>
+                    <div class="col-sm-3">
+                        <h2>Мы в медиа</h2>
+                        <nav class="footer-menu">
+                            <ul class="footer-menu__list">
+                                <div class="footer-menu__item"><a href="#" class="footer-menu__link">Новости</a></div>
+                                <div class="footer-menu__item"><a href="#" class="footer-menu__link">Фото и видео</a></div>
+                            </ul>
+                        </nav>
+                    </div>
+                    <div class="col-sm-3">
+                        <h2>Остальное</h2>
+                        <nav class="footer-menu">
+                            <ul class="footer-menu__list">
+                                <div class="footer-menu__item"><a href="#" class="footer-menu__link">Федерация</a></div>
+                                <div class="footer-menu__item"><a href="#" class="footer-menu__link">Документы</a></div>
+                                <div class="footer-menu__item"><a href="#" class="footer-menu__link">О нас</a></div>
+                            </ul>
+                        </nav>
+                    </div>
+                    <div class="footer__contacts col-sm-3">
+                        <h2>Контакты</h2>
+                        <p><span>Адрес:</span> г. Ижевск, <span class="hidden-lg hidden-md hidden-sm"><br></span> ул. 50 лет Пионерии, д 41, оф. 7</p>
+                        <p><span>Телефон:</span> +7 (912) 850-33-44</p>
+                        <a class="elem-btn popup-modal hidden-lg hidden-md hidden-sm" data-popup-modal href="#feedback">Обратная связь</a>
+                    </div>
+                </div>
+                <div class="d-flex align-items-center footer__row">
+                    <div class="footer__social d-flex col-12 col-sm-9 align-items-center">
+                        <a href="#" class="header__social-link"> <svg aria-hidden="true" class="icon icon-vk">
+    <use xlink:href="assets/images/required/sprite.svg#vk"></use>
+  </svg>
+                        </a>
+                        <a href="#" class="header__social-link"> <svg aria-hidden="true" class="icon icon-fb">
+    <use xlink:href="assets/images/required/sprite.svg#fb"></use>
+  </svg>
+                        </a>
+                        <a href="#" class="header__social-link"> <svg aria-hidden="true" class="icon icon-tw">
+    <use xlink:href="assets/images/required/sprite.svg#tw"></use>
+  </svg>
+                        </a>
+                    </div>
+                    <div class="col-sm-3 align-items-center">
+                        <a class="elem-btn popup-modal hidden-xs" data-popup-modal href="#feedback">Обратная связь</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-copywrite d-flex align-items-center">
+                <div class="container">
+                    <p>Федерация Баскетбола «УДМУРТИЯ» <span class="hidden-lg hidden-md hidden-sm"><br></span> © 2016 - 2020</p>
+                </div>
+            </div>
+
+
+
+            <div id="feedback" class="mfp-hide white-popup-block elem-popup elem-popup__feedback">
+                <form action="" class="elem-popup__form">
+                    <div class="elem-popup__top">
+                        <h1>Форма обратной связи</h1>
+                    </div>
+                    <div class="elem-popup__row">
+                        <input type="text" placeholder="Ваше имя" class="elem-input" id="name" name="name">
+                        <input type="text" placeholder="Номер телефона" class="elem-input" id="phone" name="phone">
+                    </div>
+                    <textarea name="" id="" cols="30" rows="10" placeholder="Комментарий" class="elem-input elem-textarea"></textarea>
+                    <button type="submit" class="elem-btn">Отправить данные</button>
+                </form>
+                <a class="popup-modal-dismiss mfp-close close" href="#">Закрыть</a></p>
+            </div>
+
+            <div id="town" class="mfp-hide white-popup-block elem-popup elem-popup__town">
+                <form action="" class="elem-popup__form">
+                    <div class="elem-popup__top">
+                        <h1>Выбор города</h1>
+                    </div>
+                    <div class="elem-popup__row">
+                        <div class="box-banner__search-box">
+                            <div class="box-banner__search-icon">
+
+                                <svg aria-hidden="true" class="icon icon-search">
+    <use xlink:href="assets/images/required/sprite.svg#search"></use>
+  </svg>
+
+                            </div>
+                            <input type="text" placeholder="Начните вводить название города">
+                        </div>
+                    </div>
+                    <div class="elem-popup__wrapper">
+                        <div class="elem-popup__col">
+                            <a href="#">Москва</a>
+                            <a href="#">Санкт-Петербург</a>
+                            <a href="#">Ярославль</a>
+                        </div>
+                        <div class="elem-popup__col">
+                            <a href="#">Москва</a>
+                            <a href="#">Санкт-Петербург</a>
+                            <a href="#">Ярославль</a>
+                        </div>
+                        <div class="elem-popup__col">
+                            <a href="#">Москва</a>
+                            <a href="#">Санкт-Петербург</a>
+                            <a href="#">Ярославль</a>
+                        </div>
+                    </div>
+                    <button type="submit" class="elem-btn">Отправить данные</button>
+                </form>
+                <a class="popup-modal-dismiss mfp-close close" href="#">Закрыть</a></p>
+            </div>
+            <div id="filter" class="mfp-hide white-popup-block elem-popup elem-popup__filter">
+                <form action="" class="elem-popup__form">
+                    <div class="elem-popup__top">
+                        <h1>Выбор города</h1>
+                    </div>
+
+                    <select>
+					<option>Премьер Лига</option>
+					<option>Премьер Лига2</option>
+					<option>Премьер Лига3</option>
+				</select>
+                    <select>
+					<option>Мужчины</option>
+					<option>Женщины</option>
+				</select>
+                    <select>
+					<option>Период</option>
+					<option>Период2</option>
+				</select>
+                    <select>
+					<option>Команда</option>
+					<option>Команда2</option>
+				</select>
+
+                    <div class="elem-popup__row">
+                        <select>
+					<option>спортзал</option>
+					<option>спортзал2</option>
+				</select>
+                        <div class="box-games__town popup-modal" data-popup-modal href="#town">
+                            <div class="box-games__town-icon">
+                                <svg aria-hidden="true" class="icon icon-town">
+    <use xlink:href="assets/images/required/sprite.svg#town"></use>
+  </svg>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="elem-btn">Отправить данные</button>
+                </form>
+                <a class="popup-modal-dismiss mfp-close close" href="#">Закрыть</a></p>
+            </div>
+
+
+
+        </footer>
+        </div>
+        <!-- page-wrapper end -->
+
+        <!-- JavaScript files placed at the end of the document so the pages load faster
+	================================================== -->
+
+        <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+
+        <script src="js/libs.js"></script>
+        <script src="js/vendors~libs.js"></script>
+        <script src="js/main.js"></script>
+</body>
+
+</html>

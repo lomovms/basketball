@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html>
+  <head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<title>Page title with twig</title>
+	<meta name="description" content="">
+	<meta name="author" content="">
+
+	<!-- Mobile Meta -->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<!-- <meta name="viewport" content="width=device-width, target-densitydpi=device-dpi"> -->
+
+	<!-- Prevent click-to-call by Skype -->
+	<meta name="SKYPE_TOOLBAR" content ="SKYPE_TOOLBAR_PARSER_COMPATIBLE" />
+
+	<!-- Prevent iOS Safary detect numbers as phone -->
+	<meta name="format-detection" content="telephone=no">
+
+	<!-- Favicon -->
+	<link rel="shortcut icon" href="favicon.ico">
+
+	<!-- build:styles_version -->
+	<link rel="stylesheet" href="template_styles.css">
+	  <!-- endbuild -->
+
+  </head>
+
+  <body class="page-main">
+
+	<div class="page">
+	  <header id="header" class="header" data-header-scroll-down>
+  <div class="header-top">
+    <div class="container">
+      <div class="d-flex align-items-center">
+        <div class="col-sm-1 col-2 header_logo">
+          <a href="/" class="logo">
+            
+              <svg aria-hidden="true" class="icon icon-logo">
+    <use xlink:href="assets/images/required/sprite.svg#logo"></use>
+  </svg>
+
+          </a>
+        </div>
+        <div class="elem-burger  hidden-lg hidden-md hidden-sm">
+               <div class="hamburger" data-hamburger>
+        <div class="hamburger__menu">
+            <span class="hamburger__line"></span>
+            <span class="hamburger__line"></span>
+            <span class="hamburger__line"></span>
+        </div>
+        <div class="hamburger__cross">
+            <span class="hamburger__cross-line"></span>
+            <span class="hamburger__cross-line"></span>
+        </div>
+    </div>
+
+            <div class="menu-mobile__bg">
+              <div class="menu-mobile" data-menu-mobile>
+                <div class="menu-mobile__top">
+                  <div class="menu-mobile__title">Навигация</div>
+                  <div class="menu-mobile__close" data-close>Закрыть</div>
+                </div>
+                <div class="menu-mobile__bottom">
+                
+                  <div class="header__city">Удмуртия</div>
+                              
+            
+    <nav class="menu-top " data-menu-top data-scroll-to>
+
+        <ul class="menu-top__list">
+
+                            <li class="menu-top__item">
+                    <a href="main.html" class="menu-top__link
+                             "
+                             >
+                        Главная
+                    </a>
+                </li>
+                            <li class="menu-top__item">
+                    <a href="activity.html" class="menu-top__link
+                             "
+                             >
+                        Мероприятия
+                    </a>
+                </li>
+                            <li class="menu-top__item">
+                    <a href="match.html" class="menu-top__link
+                             "
+                             >
+                        Матчи
+                    </a>
+                </li>
+                            <li class="menu-top__item">
+                    <a href="photos.html" class="menu-top__link
+                             "
+                             >
+                        Медиа
+                    </a>
+                </li>
+                            <li class="menu-top__item">
+                    <a href="news.html" class="menu-top__link
+                             "
+                             >
+                        Новости
+                    </a>
+                </li>
+                            <li class="menu-top__item">
+                    <a href="adaptive.html" class="menu-top__link
+                             "
+                             >
+                        Адаптивный спорт
+                    </a>
+                </li>
+            
+        </ul>
+    </nav>
+
+                              
+            
+    <nav class="menu-header " data-menu-header data-scroll-to>
+
+        <ul class="menu-header__list">
+
+                            <li class="menu-header__item">
+                    <a href="docs.html" class="menu-header__link
+                             "
+                             >
+                        Документы
+                    </a>
+                </li>
+                            <li class="menu-header__item">
+                    <a href="contacts.html" class="menu-header__link
+                             "
+                             >
+                        Контакты
+                    </a>
+                </li>
+                            <li class="menu-header__item">
+                    <a href="about.html" class="menu-header__link
+                             "
+                             >
+                        О нас
+                    </a>
+                </li>
+            
+        </ul>
+    </nav>
+
+
+
+                  <div class="header__social col-sm-2 d-flex align-items-center">
+                    <a href="#" class="header__social-link">  <svg aria-hidden="true" class="icon icon-vk">
+    <use xlink:href="assets/images/required/sprite.svg#vk"></use>
+  </svg>
+</a>
+                    <a href="#" class="header__social-link">  <svg aria-hidden="true" class="icon icon-fb">
+    <use xlink:href="assets/images/required/sprite.svg#fb"></use>
+  </svg>
+</a>
+                    <a href="#" class="header__social-link">  <svg aria-hidden="true" class="icon icon-tw">
+    <use xlink:href="assets/images/required/sprite.svg#tw"></use>
+  </svg>
+</a>
+                  </div>
+                </div>
+                  <a class="elem-btn popup-modal " data-popup-modal href="#feedback">Обратная связь</a>
+                </div>
+              </div>
+            </div>
+        <div class="col-sm-8 d-flex align-items-center hidden-xs">
+        
+          <div class="header__city">Удмуртия</div> 
+                      
+            
+    <nav class="menu-header " data-menu-header data-scroll-to>
+
+        <ul class="menu-header__list">
+
+                            <li class="menu-header__item">
+                    <a href="docs.html" class="menu-header__link
+                             "
+                             >
+                        Документы
+                    </a>
+                </li>
+                            <li class="menu-header__item">
+                    <a href="contacts.html" class="menu-header__link
+                             "
+                             >
+                        Контакты
+                    </a>
+                </li>
+                            <li class="menu-header__item">
+                    <a href="about.html" class="menu-header__link
+                             "
+                             >
+                        О нас
+                    </a>
+                </li>
+            
+        </ul>
+    </nav>
+
+          
+         
+        </div>
+        <div class="header__feedback col-sm-3 hidden-xs">
+          <a class="elem-btn popup-modal " data-popup-modal href="#feedback">Обратная связь</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="header-bottom hidden-xs">
+    <div class="container">
+      <div class="d-flex align-items-center">
+        <div class="col-sm-10 d-flex align-items-center">
+                      
+            
+    <nav class="menu-top " data-menu-top data-scroll-to>
+
+        <ul class="menu-top__list">
+
+                            <li class="menu-top__item">
+                    <a href="main.html" class="menu-top__link
+                             "
+                             >
+                        Главная
+                    </a>
+                </li>
+                            <li class="menu-top__item">
+                    <a href="activity.html" class="menu-top__link
+                             "
+                             >
+                        Мероприятия
+                    </a>
+                </li>
+                            <li class="menu-top__item">
+                    <a href="match.html" class="menu-top__link
+                             "
+                             >
+                        Матчи
+                    </a>
+                </li>
+                            <li class="menu-top__item">
+                    <a href="photos.html" class="menu-top__link
+                             "
+                             >
+                        Медиа
+                    </a>
+                </li>
+                            <li class="menu-top__item">
+                    <a href="news.html" class="menu-top__link
+                             "
+                             >
+                        Новости
+                    </a>
+                </li>
+                            <li class="menu-top__item">
+                    <a href="adaptive.html" class="menu-top__link
+                             "
+                             >
+                        Адаптивный спорт
+                    </a>
+                </li>
+            
+        </ul>
+    </nav>
+
+        </div>
+        <div class="header__social col-sm-2 d-flex align-items-center">
+          <a href="#" class="header__social-link">  <svg aria-hidden="true" class="icon icon-vk">
+    <use xlink:href="assets/images/required/sprite.svg#vk"></use>
+  </svg>
+</a>
+          <a href="#" class="header__social-link">  <svg aria-hidden="true" class="icon icon-fb">
+    <use xlink:href="assets/images/required/sprite.svg#fb"></use>
+  </svg>
+</a>
+          <a href="#" class="header__social-link">  <svg aria-hidden="true" class="icon icon-tw">
+    <use xlink:href="assets/images/required/sprite.svg#tw"></use>
+  </svg>
+</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+	  <main>
+		
+      
+
+    <div class="box-404">
+       <div class="box-404__error">
+            <span>5</span>
+              <svg aria-hidden="true" class="icon icon-ball">
+    <use xlink:href="assets/images/required/sprite.svg#ball"></use>
+  </svg>
+
+            <span>5</span>
+        </div>
+       <div class="box-404__text">Кажется, что-то пошло не так..</div>
+       <div class="box-404__btn">
+            <a href="#" class="elem-btn">На главную</a>
+       </div>
+    </div>
+
+	
+
+	  </main>
+
+	 
+	</div> <!-- page-wrapper end -->
+
+	<!-- JavaScript files placed at the end of the document so the pages load faster
+	================================================== -->
+
+    <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+
+    <script src="js/libs.js"></script>
+    <script src="js/vendors~libs.js"></script>
+	<script src="js/main.js"></script>
+  </body>
+</html>
